@@ -23,7 +23,7 @@ seats, to then, which the consumer may accept the selection or modify the criter
 switch entirely to interactive seat selection.
 
 ## Important Note
-There are some more points that ned to be discussed some more and also need more emphasising,
+There are some more points that need to be discussed some more and also need more emphasising,
 as the above notes are a summary, and can be discussed on more.
 
 ## Use cases I identified
@@ -32,8 +32,8 @@ as the above notes are a summary, and can be discussed on more.
 * Provide/Verify Customer Profile
 * View upcoming events
 * Search shows by date range
-* select show
-* select seats
+* Select show
+* Select seats
   - Interactive Selection (Generalisation)
   - Automatic Selection (Generalisation)
 * Purchase Tickets
