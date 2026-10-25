@@ -11,3 +11,5 @@ This folder focuses on consumer actor within the BCPA System.
 It is essentially a general identification and analysis of interactions between the
 Consumer Actor and BCPA System. It revolves around the individual use case digram
 for the Consumer.
+
+# Venue Manager Use Case Diagram
