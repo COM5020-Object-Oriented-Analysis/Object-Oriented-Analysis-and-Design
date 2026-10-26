@@ -1,7 +1,7 @@
 # Consumer Use Case Diagram
 
 ## Overview
-This folder focuses on consumer actor within the BCPA System.
+This focuses on consumer actor within the BCPA System.
 
 ## Files
 1. Consumer use case diagram
@@ -13,3 +13,15 @@ Consumer Actor and BCPA System. It revolves around the individual use case digra
 for the Consumer.
 
 # Venue Manager Use Case Diagram
+
+## Overview
+This focusses on the Venue Manager actor within the BCPA System.
+
+## Files
+1. Venue Manager use case diagram
+2. Notes for UML Use Case Scenario
+
+## Purpose
+It is essentially a general identification and analysis of interactions between the
+Venue Manager Actor and BCPA System. It revolves around the individual use case
+diagram for the Venue Manager.
