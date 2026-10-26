@@ -5,7 +5,7 @@ This focuses on consumer actor within the BCPA System.
 
 ## Files
 1. Consumer use case diagram
-2. Notes for UML Use Case Scenario
+2. Notes for Consumer UML Use Case Scenario
 
 ## Purpose
 It is essentially a general identification and analysis of interactions between the
