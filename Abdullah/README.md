@@ -19,9 +19,21 @@ This focusses on the Venue Manager actor within the BCPA System.
 
 ## Files
 1. Venue Manager use case diagram
-2. Notes for Venue Manager UML Use Case Scenario
 
 ## Purpose
 It is essentially a general identification and analysis of interactions between the
 Venue Manager Actor and BCPA System. It revolves around the individual use case
 diagram for the Venue Manager.
+
+# Agent Use Case Diagram
+
+## Overview
+This focuses on the Agent actor within the BCPA System.
+
+# Files
+1. Agent use case diagram
+
+# Purpose
+It is essentially a general identification and analysis of interactions between the
+Agent Actor and BCPA System. It revolves around the individual us case diagram for
+the Agent.
