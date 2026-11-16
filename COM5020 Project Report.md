@@ -43,13 +43,56 @@ When users select interactive seat selection, they are presented with a floor ch
 - The Venue Manager
 - The Agent
 
-In addition to the use case diagrams for each of the above subsections, provide a table numbering the use cases for each actor with description of what the use case does.
+The following tables list the use cases shown on the canonical individual diagrams (Figures 1–3), taken from the ArgoUML model in `Johnny/5020.zargo`.
+
+### Consumer (Figure 1)
+
+| No. | Use case                           | Description                                                                                                                          |
+| --- | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| C1  | Sign In                            | Authenticates with a valid sign-on and password before accessing the system                                                          |
+| C2  | Provide or verify consumer profile | CRUD profile details, including the mailing address used for tickets and promotional contact.                                        |
+| C3  | Select Show From Upcoming Events   | Browses upcoming events and chooses a show                                                                                           |
+| C4  | Select Show By Date                | Optionally narrows show choice to a given date range extends C3.                                                                     |
+| C5  | Select Seats                       | Enters seat selection for the chosen show, a general case                                                                            |
+| C6  | Select Seat Interactively          | allows user to select a seat through an iteractive interface while the seat is selected but not submitted it would be placed on hold |
+| C7  | Select Best Available Seat         | Specifies price range and number of seats; the system proposes the best available allocation.                                        |
+| C8  | Purchase Tickets                   | General case completes the transaction for the seats.                                                                                |
+| C9  | Apply Volume Discount              | During purchase, a volume discount is applied to the ticket in a conditional manner.                                                 |
+| C10 | Pay by Credit Card                 | Submits card payment for the selected seats as part of purchase.                                                                     |
+| C11 | Generate and Mail Tickets          | Upon successful payment, the system produces digital or physical tickets                                                             |
+
+### Agent (Figure 2)
+
+| No. | Use case                         | Description                                                                                                                                                                     |
+| --- | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| A1  | Consumer ticketing path (C1–C11) | May perform the same use cases as the Consumer (Figure 1, rows C1–C11) on behalf of the customer at an authorised outlet, subject to the agent contract and assigned inventory. |
+| A2  | View Sales                       | Reviews sales activity tied to the outlet, within the scope allowed by the agent contract.                                                                                      |
+
+### Venue Manager (Figure 3)
+
+| No. | Use case                         | Description                                                                               |
+| --- | -------------------------------- | ----------------------------------------------------------------------------------------- |
+| V1  | Sign In                          | Authenticates to access the system.                                                       |
+| V2  | Add Event                        | Creates a new event in the event catalogue.                                               |
+| V3  | Schedule performance             | Schedules a performance slot, a generalization containing both event and show scheduling. |
+| V4  | Schedule event                   | Schedules an event as a specialization of performance.                                    |
+| V5  | Schedule show                    | Schedules an individual show for an event.                                                |
+| V6  | Reschedule performance           | Adjusts date or time of a performance.                                                    |
+| V7  | Reschedule event                 | Adjusts event date or time when required.                                                 |
+| V8  | Reschedule show                  | Adjusts date or time of a single show.                                                    |
+| V9  | Set maximum seats per customer   | Sets the cap on how many seats one customer may buy per show.                             |
+| V10 | Define Promotion                 | Defines a promotion and its pricing structure for seats on a show.                        |
+| V11 | Assign Seats to a promotion      | Dynamically assigns seats to a promotion, comined with reassignment                       |
+| V12 | Define show Discount             | Sets show discounts within the promotion                                                  |
+| V13 | Target Customers for a promotion | Directs a promotion at customers based on stored profile information.                     |
+| V14 | Manage Agent Contract            | Maintains agent contracts, including commission and platform terms of use.                |
+| V15 | Define Sales Agreement           | Defines the sales agreement that assigns seat inventory to an agent for a date range.     |
 
 Provide a discussion and explanation of the choices you made (the discussion part will contribute to the 2000 words limit).
 
 Indicate clearly which individual model was generated by which student. Assign name of student to the model.
 
-On the 19th of October 2026 Ionut created three diagrams for the respective actors: Figure 1 the consumer, Figure 2 the agent, and Figure 3 the venue manager. On the 18th of October and 26th October Abdullah contributed by creating his own equivalent versions themed Figure 4, Figure 5, and Figure 6.
+On the 19th of October 2026 Ionut created three diagrams for the respective actors: Figure 1 the consumer, Figure 2 the agent, and Figure 3 the venue manager. On the 18th of October and 26th October Abdullah contributed by creating his own equivalent versions themed Figure 4, Figure 5, and Figure 6. For the report, the canonical individual models are Ionut’s Figures 1–3.
 
 ![Figure 1. Consumer use case diagram](media/figures/fig1-consumer-argouml.png)
 
@@ -75,7 +118,17 @@ On the 19th of October 2026 Ionut created three diagrams for the respective acto
 
 **Figure 6.** Venue manager use case diagram, drawn by Abdullah.
 
-Figure 1 and Figure 4 feature
+Figure 1 and Figure 4 are similar, ultimately supporting eachother, the main differences being within how show selection and purchasing occur.
+
+In Figure 4 two separate browse use cases are showcased "view upcoming events", "search shows by date range" along with a separate "select show". Figure 1 merges these 3 use cases into "Select Show from Upcoming Events" which is extended by "Select Show by Date", in plain words, browsing by date is made optional in Figure 1.
+
+Figure 4 models "Purchase Tickets" as a combination including "Process Credit Card Payment" and "Generate Tickets". Figure 1 adds "Apply Volume Discount" and "Pay by Credit Card" under "Purchase" while making "Generate and Mail Ticket" be linked through an include arrow to "Pay by Credit Card".
+
+The group preferred Figure 1 mainly for the `<<extend>>` show selection structure nad the clearer discount, purchase, and mail flow
+
+Figure 2 and Figure 5 reached a consensus upon which the agent duplicates the use cases of the customer while being able to view the sales.
+
+Figure 7 and Figure 3 featured some meanigful differences
 
 # The Use Case Diagram for the Whole System
 
