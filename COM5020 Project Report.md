@@ -47,46 +47,46 @@ The following tables list the use cases shown on the canonical individual diagra
 
 ### Consumer (Figure 1)
 
-| No. | Use case                           | Description                                                                                                                          |
-| --- | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
-| C1  | Sign In                            | Authenticates with a valid sign-on and password before accessing the system                                                          |
-| C2  | Provide or verify consumer profile | CRUD profile details, including the mailing address used for tickets and promotional contact.                                        |
-| C3  | Select Show From Upcoming Events   | Browses upcoming events and chooses a show                                                                                           |
-| C4  | Select Show By Date                | Optionally narrows show choice to a given date range extends C3.                                                                     |
-| C5  | Select Seats                       | Enters seat selection for the chosen show, a general case                                                                            |
-| C6  | Select Seat Interactively          | allows user to select a seat through an iteractive interface while the seat is selected but not submitted it would be placed on hold |
-| C7  | Select Best Available Seat         | Specifies price range and number of seats; the system proposes the best available allocation.                                        |
-| C8  | Purchase Tickets                   | General case completes the transaction for the seats.                                                                                |
-| C9  | Apply Volume Discount              | During purchase, a volume discount is applied to the ticket in a conditional manner.                                                 |
-| C10 | Pay by Credit Card                 | Submits card payment for the selected seats as part of purchase.                                                                     |
-| C11 | Generate and Mail Tickets          | Upon successful payment, the system produces digital or physical tickets                                                             |
+| No. | Use case                           | Description                                                                                                                                  | Relationship                                   |
+| --- | ---------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
+| C1  | Sign In                            | Authenticates with a valid sign-on and password before accessing the system                                                                  |                                                |
+| C2  | Provide or verify consumer profile | CRUD's profile details, including the mailing address used for tickets and promotional contact.                                              |                                                |
+| C3  | Select Show From Upcoming Events   | Browses upcoming events and chooses a show                                                                                                   |                                                |
+| C4  | Select Show By Date                | Narrows show choice to a given date range                                                                                                    | Optional extension of C3                       |
+| C5  | Select Seats                       | Enters seat selection for the chosen show                                                                                                    | General case; C6 and C7 specialise             |
+| C6  | Select Seat Interactively          | It allows the user to select a seat through an interactive interface while the seat is selected but not submitted it would be placed on hold | Specialisation of C5; optional extension of C3 |
+| C7  | Select Best Available Seat         | Specifies price range and number of seats; the system proposes the best available allocation.                                                | Specialisation of C5; optional extension of C3 |
+| C8  | Purchase Tickets                   | Completes the transaction for the seats.                                                                                                     | General case; C9 and C10 specialise            |
+| C9  | Apply Volume Discount              | During purchase, a volume discount is applied to the ticket in a conditional manner.                                                         | Specialisation of C8                           |
+| C10 | Pay by Credit Card                 | Submits card payment for the selected seats as part of purchase.                                                                             | Specialisation of C8                           |
+| C11 | Generate and Mail Tickets          | Upon successful payment, the system produces digital or physical tickets                                                                     | Obligatory part of C10                         |
 
 ### Agent (Figure 2)
 
-| No. | Use case                         | Description                                                                                                                                                                     |
-| --- | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| A1  | Consumer ticketing path (C1–C11) | May perform the same use cases as the Consumer (Figure 1, rows C1–C11) on behalf of the customer at an authorised outlet, subject to the agent contract and assigned inventory. |
-| A2  | View Sales                       | Reviews sales activity tied to the outlet, within the scope allowed by the agent contract.                                                                                      |
+| No. | Use case                         | Description                                                                                                                                                                     | Relationship |
+| --- | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
+| A1  | Consumer ticketing path (C1–C11) | May perform the same use cases as the Consumer (Figure 1, rows C1–C11) on behalf of the customer at an authorised outlet, subject to the agent contract and assigned inventory. | As C1–C11    |
+| A2  | View Sales                       | Reviews sales activity tied to the outlet, within the scope allowed by the agent contract.                                                                                      |              |
 
 ### Venue Manager (Figure 3)
 
-| No. | Use case                         | Description                                                                               |
-| --- | -------------------------------- | ----------------------------------------------------------------------------------------- |
-| V1  | Sign In                          | Authenticates to access the system.                                                       |
-| V2  | Add Event                        | Creates a new event in the event catalogue.                                               |
-| V3  | Schedule performance             | Schedules a performance slot, a generalization containing both event and show scheduling. |
-| V4  | Schedule event                   | Schedules an event as a specialization of performance.                                    |
-| V5  | Schedule show                    | Schedules an individual show for an event.                                                |
-| V6  | Reschedule performance           | Adjusts date or time of a performance.                                                    |
-| V7  | Reschedule event                 | Adjusts event date or time when required.                                                 |
-| V8  | Reschedule show                  | Adjusts date or time of a single show.                                                    |
-| V9  | Set maximum seats per customer   | Sets the cap on how many seats one customer may buy per show.                             |
-| V10 | Define Promotion                 | Defines a promotion and its pricing structure for seats on a show.                        |
-| V11 | Assign Seats to a promotion      | Dynamically assigns seats to a promotion, comined with reassignment                       |
-| V12 | Define show Discount             | Sets show discounts within the promotion                                                  |
-| V13 | Target Customers for a promotion | Directs a promotion at customers based on stored profile information.                     |
-| V14 | Manage Agent Contract            | Maintains agent contracts, including commission and platform terms of use.                |
-| V15 | Define Sales Agreement           | Defines the sales agreement that assigns seat inventory to an agent for a date range.     |
+| No. | Use case                         | Description                                                                    | Relationship                       |
+| --- | -------------------------------- | ------------------------------------------------------------------------------ | ---------------------------------- |
+| V1  | Sign In                          | Authenticates to access the system.                                            |                                    |
+| V2  | Add Event                        | Creates a new event.                                                           |                                    |
+| V3  | Schedule performance             | Schedules a performance slot covering event and show scheduling.               | General case; V4 and V5 specialise |
+| V4  | Schedule event                   | Schedules an event.                                                            | Specialisation of V3               |
+| V5  | Schedule show                    | Schedules an individual show for an event.                                     | Specialisation of V3               |
+| V6  | Reschedule performance           | Adjusts date or time of a performance.                                         | General case; V7 and V8 specialise |
+| V7  | Reschedule event                 | Adjusts event date or time when required.                                      | Specialisation of V6               |
+| V8  | Reschedule show                  | Adjusts date or time of a single show.                                         | Specialisation of V6               |
+| V9  | Set maximum seats per customer   | Sets the maximum seats that one customer may buy per show.                     |                                    |
+| V10 | Define Promotion                 | Defines a promotion and its pricing structure for seats on a show.             |                                    |
+| V11 | Assign Seats to a promotion      | Dynamically assigns seats to a promotion, combined with reassignment.          | Optional extension of V10          |
+| V12 | Define show Discount             | Sets show discounts within the promotion.                                      |                                    |
+| V13 | Target Customers for a promotion | Directs a promotion at specific customers based on stored profile information. | Optional extension of V10          |
+| V14 | Manage Agent Contract            | Maintains agent contracts, including commission and platform terms of use.     |                                    |
+| V15 | Define Sales Agreement           | Defines the sales agreement that assigns seats to an agent for a date range.   |                                    |
 
 Provide a discussion and explanation of the choices you made (the discussion part will contribute to the 2000 words limit).
 
@@ -106,15 +106,15 @@ On the 19th of October 2026 Ionut created three diagrams for the respective acto
 
 **Figure 3.** Venue manager use case diagram for the Online Ticketing System, drawn by Ionut. Ilia's scheduling revision is included.
 
-![Figure 4. Abdullah's consumer use case diagram](media/figures/fig5-abdullah-consumer.png)
+![Figure 4. Abdullah's consumer use case diagram](media/figures/fig4-abdullah-consumer.png)
 
 **Figure 4.** Consumer use case diagram, drawn by Abdullah.
 
-![Figure 5. Abdullah's agent use case diagram](media/figures/fig6-abdullah-agent.png)
+![Figure 5. Abdullah's agent use case diagram](media/figures/fig5-abdullah-agent.png)
 
 **Figure 5.** Agent use case diagram, drawn by Abdullah.
 
-![Figure 6. Abdullah's venue manager use case diagram](media/figures/fig7-abdullah-venue-manager.png)
+![Figure 6. Abdullah's venue manager use case diagram](media/figures/fig6-abdullah-venue-manager.png)
 
 **Figure 6.** Venue manager use case diagram, drawn by Abdullah.
 
@@ -128,7 +128,7 @@ The group preferred Figure 1 mainly for the `<<extend>>` show selection structur
 
 Figure 2 and Figure 5 reached a consensus upon which the agent duplicates the use cases of the customer while being able to view the sales.
 
-Figure 7 and Figure 3 featured some meanigful differences
+Figure 6 and Figure 3 featured some meanigful differences.
 
 # The Use Case Diagram for the Whole System
 
@@ -137,6 +137,10 @@ Consolidate the individual use case diagrams from the previous section to one si
 Provide a discussion and explanation of the choices you made (the discussion part will contribute to the 2000 words limit).
 
 Since this part represents the composition of the individual models in the previous section, the default assumption here is that all the students contributing to the individual models also contributed to this whole system model. Indicate otherwise, if this is not the case.
+
+![Figure 7. Consolidated use case diagram](media/figures/fig7-consolidated-argouml.png)
+
+**Figure 7.** Consolidated use case diagram for the Online Ticketing System, drawn by Ionut. Ilia's revisions are included.
 
 # Class Diagram for the Whole System
 
