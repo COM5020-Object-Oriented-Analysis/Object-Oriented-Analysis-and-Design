@@ -16,16 +16,14 @@ COM5020 Object Oriented Analysis and Design: CW1
 | Degree/Foundation    | Degree                                |
 | Course               | BSc. (Hons) Cyber Security            |
 
-| Student Name           | Student ID | E-Sticker |
-| ---------------------- | ---------- | --------- |
-| Ionut Cristian Ionescu | 00000000   | n/a       |
-| Abdullah               | 22402342   | n/a       |
-| Callum Luke Koppel     | 22522147   | 2664154   |
-| Ilia Ilinich           | 00000000   | n/a       |
+| Student Name           | Student ID |
+| ---------------------- | ---------- |
+| Ionut Cristian Ionescu | 00000000   |
+| Abdullah               | 22402342   |
+| Callum Luke Koppel     | 22522147   |
+| Ilia Ilinich           | 00000000   |
 
 Please mark using Guidelines: [SpLD Marking Guidelines](https://www.bucks.ac.uk/sites/default/files/2021-03/reasonable_adjustments_for_disabled_students.pdf) & [Reasonable Adjustments policy.pdf](https://www.bucks.ac.uk/sites/default/files/2025-08/Reasonable%20Adjustments%20policy.pdf)
-
-THIS IS A TEST file do edits create a release?
 
 # Project Background
 
