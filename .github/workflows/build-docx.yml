@@ -1,44 +1,46 @@
-# Builds COM5020 Project Report.md into a Word file and uploads it.
-# The docx is an artifact of this run. It is not committed.
+# Builds COM5020 Project Report.md into a Word file and publishes it
+# as a GitHub Release. The docx is not committed.
 
 name: Build report
 
 on:
-  push:
-    paths:
-      - "COM5020 Project Report.md"
-      - "cover-image.png"
-      - ".github/workflows/build-docx.yml"
-  pull_request:
-    paths:
-      - "COM5020 Project Report.md"
-      - "cover-image.png"
-      - ".github/workflows/build-docx.yml"
+    push:
+        branches:
+            - main
+        paths:
+            - "COM5020 Project Report.md"
+            - ".github/workflows/build-docx.yml"
 
 permissions:
-  contents: read
+    contents: write
 
 jobs:
-  build-docx:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
+    build-docx:
+        runs-on: ubuntu-latest
+        steps:
+            - uses: actions/checkout@v4
 
-      - name: Convert the report to docx
-        run: |
-          mkdir -p build
-          docker run --rm \
-            -v "${GITHUB_WORKSPACE}:/data" \
-            -w /data \
-            pandoc/core:3.6 \
-            "COM5020 Project Report.md" \
-            --toc \
-            --resource-path=. \
-            -o "build/COM5020 Project Report.docx"
+            - name: Convert the report to docx
+              run: |
+                  mkdir -p build
+                  docker run --rm \
+                    -v "${GITHUB_WORKSPACE}:/data" \
+                    -w /data \
+                    pandoc/core:3.6 \
+                    "COM5020 Project Report.md" \
+                    --toc \
+                    --resource-path=. \
+                    -o "build/COM5020 Project Report.docx"
 
-      - name: Upload docx artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: docx
-          path: build/COM5020 Project Report.docx
-          if-no-files-found: error
+            - name: Publish the report release
+              env:
+                  GH_TOKEN: ${{ github.token }}
+              run: |
+                  if gh release view report >/dev/null 2>&1; then
+                    gh release delete report --yes --cleanup-tag
+                  fi
+                  gh release create report \
+                    "build/COM5020 Project Report.docx" \
+                    --title "COM5020 Project Report" \
+                    --latest \
+                    --notes "Latest Word file built from COM5020 Project Report.md."
