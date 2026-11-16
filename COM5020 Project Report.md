@@ -25,6 +25,8 @@ COM5020 Object Oriented Analysis and Design: CW1
 
 Please mark using Guidelines: [SpLD Marking Guidelines](https://www.bucks.ac.uk/sites/default/files/2021-03/reasonable_adjustments_for_disabled_students.pdf) & [Reasonable Adjustments policy.pdf](https://www.bucks.ac.uk/sites/default/files/2025-08/Reasonable%20Adjustments%20policy.pdf)
 
+THIS IS A TEST file do edits work?
+
 # Project Background
 
 The Bucks Centre for the Performing Arts (BCPA), an entertainment venue, wants to allow customers to order tickets through the Internet. This new Online Ticketing System (OTS) must allow customers to view a list of upcoming events or view scheduled shows by date, select seats from a seating chart, hold seats while they complete their selection, and purchase the selected seats. The BCPA has contracts with several ticket agents at various ticket outlets. These contracts define the agents’ commissions and the terms and conditions for the sale of tickets. The contract authorises the agent to use the OTS. Associated with the contract is a sales agreement that defines the seats assigned to the agent for sale. One agent may not sell seats assigned to another agent. Seat assignments apply to a set of seats for a specified date range, rather than to specific shows.
