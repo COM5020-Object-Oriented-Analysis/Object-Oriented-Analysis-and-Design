@@ -1,0 +1,44 @@
+# Builds COM5020 Project Report.md into a Word file and uploads it.
+# The docx is an artifact of this run. It is not committed.
+
+name: Build report
+
+on:
+  push:
+    paths:
+      - "COM5020 Project Report.md"
+      - "cover-image.png"
+      - ".github/workflows/build-docx.yml"
+  pull_request:
+    paths:
+      - "COM5020 Project Report.md"
+      - "cover-image.png"
+      - ".github/workflows/build-docx.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build-docx:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Convert the report to docx
+        run: |
+          mkdir -p build
+          docker run --rm \
+            -v "${GITHUB_WORKSPACE}:/data" \
+            -w /data \
+            pandoc/core:3.6 \
+            "COM5020 Project Report.md" \
+            --toc \
+            --resource-path=. \
+            -o "build/COM5020 Project Report.docx"
+
+      - name: Upload docx artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: docx
+          path: build/COM5020 Project Report.docx
+          if-no-files-found: error

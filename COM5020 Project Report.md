@@ -1,0 +1,101 @@
+![Buckinghamshire New University](cover-image.png)
+
+School of Creative and Digital Industries
+
+COM5020 Object Oriented Analysis and Design: CW1
+
+| Field                | Value                                 |
+| -------------------- | ------------------------------------- |
+| Module Title         | Object Oriented Analysis and Design   |
+| Module Code          | COM5020                               |
+| Assignment No/Title  | CW1                                   |
+| Assessment Weighting | 80%                                   |
+| Submission Date      | Thursday 10th December 2026 at 14:00. |
+| Feedback Date        | + 3 Weeks                             |
+| Module Tutor         | Benjamin Aziz                         |
+| Degree/Foundation    | Degree                                |
+| Course               | BSc. (Hons) Cyber Security            |
+
+| Student Name           | Student ID | E-Sticker |
+| ---------------------- | ---------- | --------- |
+| Ionut Cristian Ionescu | 00000000   | n/a       |
+| Abdullah               | 22402342   | n/a       |
+| Callum Luke Koppel     | 22522147   | 2664154   |
+| Ilia Ilinich           | 00000000   | n/a       |
+
+Please mark using Guidelines: [SpLD Marking Guidelines](https://www.bucks.ac.uk/sites/default/files/2021-03/reasonable_adjustments_for_disabled_students.pdf) & [Reasonable Adjustments policy.pdf](https://www.bucks.ac.uk/sites/default/files/2025-08/Reasonable%20Adjustments%20policy.pdf)
+
+# Project Background
+
+The Bucks Centre for the Performing Arts (BCPA), an entertainment venue, wants to allow customers to order tickets through the Internet. This new Online Ticketing System (OTS) must allow customers to view a list of upcoming events or view scheduled shows by date, select seats from a seating chart, hold seats while they complete their selection, and purchase the selected seats. The BCPA has contracts with several ticket agents at various ticket outlets. These contracts define the agents’ commissions and the terms and conditions for the sale of tickets. The contract authorises the agent to use the OTS. Associated with the contract is a sales agreement that defines the seats assigned to the agent for sale. One agent may not sell seats assigned to another agent. Seat assignments apply to a set of seats for a specified date range, rather than to specific shows.
+
+The venue manager is responsible for managing promotions for each show. A promotion defines the pricing structure for seats for a show. A pricing structure must accommodate different prices for adults, students, children, and senior citizens. Discounts are defined per show. A promotion can be unique to each showing of an event. For example, the promotion for a Saturday matinee may be different from the promotion for the Saturday evening show. A promotion can be specific to seats within a show. A promotion may also be reused for many shows across numerous events.
+
+The system must be capable of displaying the price for each seat on the seating chart. Assigning seats to promotions must be dynamic; that is, seats may be reassigned to different promotions if a show sells either better or worse than anticipated. The system must allow the venue manager to cancel, reschedule, or add events and shows, and to change the maximum number of seats that may be purchased by a customer for each show.
+
+A consumer will access the OTS via the Internet. The user interface will be implemented using an Object-Oriented (OO) language application to be embedded as an app in a smart phone, rather than standard browsers HTML-based pages. Consumers must provide a valid sign-on and password. They must then provide or verify their customer profile information. The customer profile includes address information for mailing the tickets. This information is also used to target customers for special promotions. The system must keep this customer information on file so that returning consumers can use their existing sign-on and password without having to re-enter their information. Consumers are then presented with a choice between selecting a show from a list of upcoming events or selecting from a list of shows within a given date range. Once consumers select a show, they are offered the choice of either interactively selecting seats or having the system select the best available seats within a specified price range.
+
+When users select interactive seat selection, they are presented with a floor chart of the Concert Hall. The seating chart is coloured according to the status of the seats for each show; for example, available, held, or sold. Selecting a seat places it on hold so that no one else can select it while the user completes the transaction. Deselecting a seat removes the hold and makes the seat available again to other users. Users can select up to the maximum number of seats per customer set for the show by the venue manager. When users select automatic seat selection, they must provide a price range and the number of seats desired. The system will then attempt to select the “best” seats available. Once the attempt is completed, the system will either display the resulting seating chart with the selected seats highlighted or display an appropriate message. Users can then either accept the selection or change the criteria, or switch to interactive seat selection. When consumers select a seat, the system will “hold” the seat so that it will appear unavailable to subsequent customers. After consumers pay for the seats, the system will mark the seats as reserved and generate tickets. If consumers choose not to purchase the seats, the system will remove the hold, thus making the seats available again.
+
+# Individual Use Case Diagrams
+
+- The Consumer
+- The Venue Manager
+- The Agent
+
+In addition to the use case diagrams for each of the above subsections, provide a table numbering the use cases for each actor with description of what the use case does.
+
+Provide a discussion and explanation of the choices you made (the discussion part will contribute to the 2000 words limit).
+
+Indicate clearly which individual model was generated by which student. Assign name of student to the model.
+
+# The Use Case Diagram for the Whole System
+
+Consolidate the individual use case diagrams from the previous section to one single diagram representing the use case model for the whole system. In addition to the consolidated use case diagram, provide a table numbering the use cases for the whole system with a description of each use case. Ensure that the final use cases names are reconciled to avoid ambiguity or repetition.
+
+Provide a discussion and explanation of the choices you made (the discussion part will contribute to the 2000 words limit).
+
+Since this part represents the composition of the individual models in the previous section, the default assumption here is that all the students contributing to the individual models also contributed to this whole system model. Indicate otherwise, if this is not the case.
+
+# Class Diagram for the Whole System
+
+In this section, you should identify the classes that the system consists of. Then create a class diagram including these classes. Identify the different associations among classes, along with model generalisations, aggregations and compositions, if applicable. Finally, assign multiplicity information to your relationships.
+
+Provide a discussion and explanation of the choices you made (the discussion part will contribute to the 2000 words limit).
+
+Indicate clearly which parts of the class diagram were generated by which student. Assign name of student to the part.
+
+# System Behaviour Modelling
+
+Produce a sketch of the BCPA User Interface, which illustrates what the computer screen might look like and generated by some drawing package. The interface, which is an informal representation of the overall system behaviour, could be based on an accompanying Storyboard or User Story, recounting how the User may use the system in their own environment. The Team should consider addressing such elements of the interface: (1) customer details, (2) main menu, (3) seating plan and (4) booking seats, amongst others.
+
+Provide a discussion and explanation of the choices you made (the discussion part will contribute to the 2000 words limit).
+
+Indicate clearly which parts of this task were generated by which student. Assign name of student to the part.
+
+# Project Management
+
+Discuss in this section briefly how your group managed the project. Give outlines of the project meetings that took place, where possible, including a summary of the minutes of each meeting. Also include a timeline of the events representing the stages of the modelling process, along with the outcome of each stage.
+
+You should also include in this section a table describing:
+
+- The overall percentage of the contribution of each of the group members
+- A summarised description of the activities carried out by each member
+
+(This part will contribute to the 2000 words limit).
+
+What sucked embedded dates in the issues
+
+# Conclusion
+
+In this section, you conclude the report giving a critical assessment of your work, including areas where you felt went well and those that did not. Using the space here to summarise the work, highlighting in particular any parts that you consider to be an achievement in this project.
+
+You can also provide an outline of any future steps that may arise from this work, or any novel ideas that could provide the ground for future work.
+
+(This part will contribute to the 2000 words limit).
+
+# References
+
+Include your reference here (if any). Preferably you should have a few (5-20), to indicate that you have performed some literature and/or technology review to provide the basis for your project work. Use the Harvard referencing style.
+
+Don’t forget to “cite” your references within the body of the report preceding this section. Otherwise, there is no point including them here.
