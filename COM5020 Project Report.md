@@ -128,7 +128,7 @@ The group preferred Figure 1 mainly for the `<<extend>>` show selection structur
 
 Figure 2 and Figure 5 reached a consensus upon which the agent duplicates the use cases of the customer while being able to view the sales.
 
-Figure 6 and Figure 3 featured some meanigful differences.
+Figure 6 and Figure 3 agree that the manager runs the programme and the prices but meaningfully differ. As part of Figure 6 adding, cancelling, and rescheduling are specialisations of the "Manage Events/Shows" goal while a show and an event are undistinguished. In the same figure the manager is connected to the both the specialisation and the general cases which means the special cases can be accessed independently. One of the actions, "Set Maximum Seats per Show" is not connected and as a result inaccessible.
 
 # The Use Case Diagram for the Whole System
 
