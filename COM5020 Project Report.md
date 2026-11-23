@@ -43,7 +43,9 @@ When users select interactive seat selection, they are presented with a floor ch
 - The Venue Manager
 - The Agent
 
-The following tables list the use cases shown on the canonical individual diagrams (Figures 1–3), taken from the ArgoUML model in `Johnny/5020.zargo`.
+The tables below list the use cases on the diagrams the group chose (Figures 1–3). Those diagrams, and the consolidated diagram in Figure 7
+
+Ionut drew the consumer, agent, and venue-manager sheets on 19 October 2026. Abdullah drew his own consumer sheet on 18 October, then an agent sheet and a venue-manager sheet on 26 October. On 17 November 2026 Ilia revised the root model. Purchase now includes card payment and mailing, and the volume discount extends purchase. Cancel performance was added, and Add Event was removed. The group adopted that root file as the model for this section.
 
 ### Consumer (Figure 1)
 
@@ -56,10 +58,10 @@ The following tables list the use cases shown on the canonical individual diagra
 | C5  | Select Seats                       | Enters seat selection for the chosen show                                                                                                    | General case; C6 and C7 specialise             |
 | C6  | Select Seat Interactively          | It allows the user to select a seat through an interactive interface while the seat is selected but not submitted it would be placed on hold | Specialisation of C5; optional extension of C3 |
 | C7  | Select Best Available Seat         | Specifies price range and number of seats; the system proposes the best available allocation.                                                | Specialisation of C5; optional extension of C3 |
-| C8  | Purchase Tickets                   | Completes the transaction for the seats.                                                                                                     | General case; C9 and C10 specialise            |
-| C9  | Apply Volume Discount              | During purchase, a volume discount is applied to the ticket in a conditional manner.                                                         | Specialisation of C8                           |
-| C10 | Pay by Credit Card                 | Submits card payment for the selected seats as part of purchase.                                                                             | Specialisation of C8                           |
-| C11 | Generate and Mail Tickets          | Upon successful payment, the system produces digital or physical tickets                                                                     | Obligatory part of C10                         |
+| C8  | Purchase Tickets                   | Completes the transaction for the seats.                                                                                                     | Includes C10 and C11; C9 extends it            |
+| C9  | Apply Volume Discount              | During purchase, a volume discount is applied to the ticket in a conditional manner.                                                         | Optional extension of C8                       |
+| C10 | Pay by Credit Card                 | Submits card payment for the selected seats as part of purchase.                                                                             | Obligatory part of C8                          |
+| C11 | Generate and Mail Tickets          | Upon successful payment, the system produces digital or physical tickets                                                                     | Obligatory part of C8                          |
 
 ### Agent (Figure 2)
 
@@ -73,7 +75,7 @@ The following tables list the use cases shown on the canonical individual diagra
 | No. | Use case                         | Description                                                                    | Relationship                       |
 | --- | -------------------------------- | ------------------------------------------------------------------------------ | ---------------------------------- |
 | V1  | Sign In                          | Authenticates to access the system.                                            |                                    |
-| V2  | Add Event                        | Creates a new event.                                                           |                                    |
+| V2  | Cancel performance               | Cancels a scheduled performance.                                               |                                    |
 | V3  | Schedule performance             | Schedules a performance slot covering event and show scheduling.               | General case; V4 and V5 specialise |
 | V4  | Schedule event                   | Schedules an event.                                                            | Specialisation of V3               |
 | V5  | Schedule show                    | Schedules an individual show for an event.                                     | Specialisation of V3               |
@@ -88,35 +90,17 @@ The following tables list the use cases shown on the canonical individual diagra
 | V14 | Manage Agent Contract            | Maintains agent contracts, including commission and platform terms of use.     |                                    |
 | V15 | Define Sales Agreement           | Defines the sales agreement that assigns seats to an agent for a date range.   |                                    |
 
-Provide a discussion and explanation of the choices you made (the discussion part will contribute to the 2000 words limit).
+![**Figure 1.** Consumer use case diagram for the Online Ticketing System, drawn by Ionut while Ilia revised purchase.](media/figures/fig1-consumer-argouml.png)
 
-Indicate clearly which individual model was generated by which student. Assign name of student to the model.
+![**Figure 2.** Agent use case diagram for the Online Ticketing System, drawn by Ionut while Ilia revised purchase.](media/figures/fig2-agent-argouml.png)
 
-On the 19th of October 2026 Ionut created three diagrams for the respective actors: Figure 1 the consumer, Figure 2 the agent, and Figure 3 the venue manager. On the 18th of October and 26th October Abdullah contributed by creating his own equivalent versions themed Figure 4, Figure 5, and Figure 6. For the report, the canonical individual models are Ionut’s Figures 1–3.
+![**Figure 3.** Venue manager use case diagram for the Online Ticketing System, drawn by Ionut while Ilia’s revised scheduling](media/figures/fig3-venue-manager-argouml.png)
 
-![**Figure 1.** Consumer use case diagram for the Online Ticketing System, drawn by Ionut.](media/figures/fig1-consumer-argouml.png)
+The interactive and automatic seat choice were modelled as part of Abdullah's diagram as specifics of seat selection while including card payment and ticket generation in purchase. Ionut's independent model agreed on seat specialisations but disagreed with splitting show selection into search by date, view upcoming events, and search show while making a payment change. Illia did not agree with the change in payment matching Abdullah and
 
-![**Figure 2.** Agent use case diagram for the Online Ticketing System, drawn by Ionut.](media/figures/fig2-agent-argouml.png)
+The agent model generated by Abdullah sells for the customer while containing the reviewal of sales and seat allocation. Ionut's diagram mostly agreed with Abdullah's only removing the allocated seat goal and naming reviewal of sales to a simpler View Sales. Illia revised the purchase path reused by the agent.
 
-![**Figure 3.** Venue manager use case diagram for the Online Ticketing System, drawn by Ionut. Ilia's scheduling revision is included.](media/figures/fig3-venue-manager-argouml.png)
-
-![**Figure 4.** Consumer use case diagram, drawn by Abdullah.](media/figures/fig4-abdullah-consumer.png)
-
-![**Figure 5.** Agent use case diagram, drawn by Abdullah.](media/figures/fig5-abdullah-agent.png)
-
-![**Figure 6.** Venue manager use case diagram, drawn by Abdullah.](media/figures/fig6-abdullah-venue-manager.png)
-
-Figure 1 and Figure 4 are similar, ultimately supporting each other, the main differences being within how show selection and purchasing occur.
-
-In Figure 4 two separate browse use cases are showcased "view upcoming events", "search shows by date range" along with a separate "select show". Figure 1 merges these 3 use cases into "Select Show from Upcoming Events" which is extended by "Select Show by Date", in plain words, browsing by date is made optional in Figure 1.
-
-Figure 4 models "Purchase Tickets" as a combination including "Process Credit Card Payment" and "Generate Tickets". Figure 1 adds "Apply Volume Discount" and "Pay by Credit Card" under "Purchase" while making "Generate and Mail Ticket" be linked through an include arrow to "Pay by Credit Card".
-
-The group preferred Figure 1 mainly for the `<<extend>>` show selection structure nad the clearer discount, purchase, and mail flow
-
-Figure 2 and Figure 5 reached a consensus upon which the agent duplicates the use cases of the customer while being able to view the sales.
-
-Figure 6 and Figure 3 agree that the manager runs the programme and the prices but meaningfully differ. As part of Figure 6 adding, cancelling, and rescheduling are specialisations of the "Manage Events/Shows" goal while a show and an event are undistinguished. In the same figure the manager is connected to the both the specialisation and the general cases which means the special cases can be accessed independently. One of the actions, "Set Maximum Seats per Show" is not connected and as a result inaccessible.
+The venue manager model generated by Abdullah CRUD's events and shows as one goal unlike Ionut's model which schedules and reschedules a performance while event and show being specific types of performances. Ionut created Add Event as a use case which Illia removed because scheduling or rescheduling a performance already covers event or show creation while adding cancel performance as well.
 
 # The Use Case Diagram for the Whole System
 
@@ -126,7 +110,7 @@ Provide a discussion and explanation of the choices you made (the discussion par
 
 Since this part represents the composition of the individual models in the previous section, the default assumption here is that all the students contributing to the individual models also contributed to this whole system model. Indicate otherwise, if this is not the case.
 
-![**Figure 7.** Consolidated use case diagram for the Online Ticketing System, drawn by Ionut. Ilia's revisions are included.](media/figures/fig7-consolidated-argouml.png)
+![**Figure 7.** Consolidated use case diagram for the Online Ticketing System, from the team model in `5020.zargo`. Ionut and Abdullah drafted it while Ilia revised it](media/figures/fig7-consolidated-argouml.png)
 
 # Class Diagram for the Whole System
 
@@ -173,7 +157,12 @@ You should also include in this section a table describing:
 
 (This part will contribute to the 2000 words limit).
 
-What sucked embedded dates in the issues
+Due dates were used as part of Github issues which were assigned to team members equally by Ionut. Github actions were implemented to provide easier collaborative writing by Ionut
+Meetings and peer reviews were held every Monday during lesson time.
+Abdullah did was assigned the consolidated diagram
+Ionut was assigned the three use cases
+Illia was assigned the class diagram
+Callum was assigned the ui
 
 # Conclusion
 
@@ -182,6 +171,8 @@ In this section, you conclude the report giving a critical assessment of your wo
 You can also provide an outline of any future steps that may arise from this work, or any novel ideas that could provide the ground for future work.
 
 (This part will contribute to the 2000 words limit).
+
+In the future we would rely heavier on the Github project management timeline, and reduce the duplication of work made evident by increasing peer review quality. Having a clearer definition of done for the individual and team would reduce revisions significantly. These changes would reduce the complexity of team work.
 
 # References
 
