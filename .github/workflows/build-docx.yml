@@ -1,4 +1,4 @@
-# Builds COM5020 Project Report.md into a Word file and publishes it
+# Builds COM5020_Project_Report.md into a Word file and publishes it
 # as a GitHub Release. The docx is not committed.
 
 name: Build report
@@ -8,6 +8,7 @@ on:
         branches:
             - main
         paths:
+            - "COM5020_Project_Report.md"
             - "COM5020 Project Report.md"
             - ".github/workflows/build-docx.yml"
 
@@ -20,6 +21,13 @@ jobs:
         steps:
             - uses: actions/checkout@v4
 
+            - name: Check for a stray report file
+              run: |
+                  if [ -e "COM5020 Project Report.md" ]; then
+                    echo "::error file=COM5020 Project Report.md::The report was renamed to COM5020_Project_Report.md. Move your changes into that file and delete this one."
+                    exit 1
+                  fi
+
             - name: Convert the report to docx
               run: |
                   mkdir -p build
@@ -27,7 +35,7 @@ jobs:
                     -v "${GITHUB_WORKSPACE}:/data" \
                     -w /data \
                     pandoc/core:3.6 \
-                    "COM5020 Project Report.md" \
+                    "COM5020_Project_Report.md" \
                     --toc \
                     --resource-path=. \
                     -o "build/COM5020 Project Report.docx"
@@ -43,4 +51,4 @@ jobs:
                     "build/COM5020 Project Report.docx" \
                     --title "COM5020 Project Report" \
                     --latest \
-                    --notes "Latest Word file built from COM5020 Project Report.md."
+                    --notes "Latest Word file built from COM5020_Project_Report.md."
