@@ -43,7 +43,7 @@ When users select interactive seat selection, they are presented with a floor ch
 - The Venue Manager
 - The Agent
 
-The tables below list the use cases on the diagrams the group chose (Figures 1–3). Those diagrams, and the consolidated diagram in Figure 7
+The tables below list the use cases on the diagrams the group chose (Figures 1–3).
 
 Ionut drew the consumer, agent, and venue-manager sheets on 19 October 2026. Abdullah drew his own consumer sheet on 18 October, then an agent sheet and a venue-manager sheet on 26 October. On 17 November 2026 Ilia revised the root model. Purchase now includes card payment and mailing, and the volume discount extends purchase. Cancel performance was added, and Add Event was removed. The group adopted that root file as the model for this section.
 
@@ -96,10 +96,7 @@ Ionut drew the consumer, agent, and venue-manager sheets on 19 October 2026. Abd
 
 ![**Figure 3.** Venue manager use case diagram for the Online Ticketing System, drawn by Ionut while Ilia’s revised scheduling](media/figures/fig3-venue-manager-argouml.png)
 
-// summary into guidance for other sections basically
-In Figure 1 the consumers can sign in, manage a profile, find a show, buy, and choose seats.
-Figure 2 relies on the same goals as Figure 1 but with an added View Sales case.
-Figure 3 is for the venue manager, able to manage the program, the prices, and agents, and the sales agreements.
+The structure of the use case diagrams follows the brief, separating the system into three distinct actors the consumer, agent, and venue manager. The goal modelling simply translated the requirements, enforcing more subjective naming and relationship structure while ensuring readability and maintainability. In Figure 1 the consumers can sign in, manage a profile, find a show, buy, and choose seats. Figure 2 relies on the same goals as Figure 1 but with an added View Sales case. Figure 3 is for the venue manager, able to manage the program, the prices, and agents, and the sales agreements.
 
 The goals of the customer must stay inside a pseudo object called Customer while the Agent object would inherit from this general case while being able to view the record called sales by using a function ViewSales. Steps to a goal are abstracted away such as holding a seat while selecting or the purchase producing a ticket for the specific seat. An event is composed of shows while a show contains seats and promotions price those seats. The agent holds the contract which should contain the dates necessary for historical logging.
 
@@ -163,7 +160,7 @@ Promotional sales are implied within the sketch and would apply details to the f
 
 ![**Figure 14.** Event Editor screens for the venue manager: seat count, core details, agent contacts, sales agreements, promotion-based seats and save confirmation, drawn by Callum K.](media/figures/fig14-ui-event-editor.png)
 
-The **Event Editor** is a detailed sketch showcasing the intrinsic process at which a <u>Venue Manager</u> controls the metadata and financials of the organisation. As per my work experience in office environments, contractual agreements were both stored physically and digitally: essentially creating a profile linking one individual to another individual or mass-group. In this example *<u>Agents</u>* lead into *<u>Sales Agreements</u>*.
+The **Event Editor** is a detailed sketch showcasing the intrinsic process at which a <u>Venue Manager</u> controls the metadata and financials of the organisation. As per my work experience in office environments, contractual agreements were both stored physically and digitally: essentially creating a profile linking one individual to another individual or mass-group. In this example _<u>Agents</u>_ lead into _<u>Sales Agreements</u>_.
 
 ![**Figure 15.** Event and show statistics screens for the agent, drawn by Callum K.](media/figures/fig15-ui-event-statistics.png)
 
