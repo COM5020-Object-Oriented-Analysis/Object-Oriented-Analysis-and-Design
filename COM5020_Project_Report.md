@@ -148,13 +148,16 @@ Limitations:
 
 # System Behaviour Modelling
 
+Curated by Callum K.  
+This section will lead through the User Experience belonging to each Consumer: the User, the Venue Manager, and the Agent. The sketches act as low fidelity wireframings to imply the layout and style of the interactive system. **Upon multi-page representations, they should be read top-to-bottom, following left-to-right.**
+
 ![**Figure 8.** Main menu sketch for the BCPA user interface, drawn by Callum K.](media/figures/fig8-ui-main-menu.png)
 
 ![**Figure 9.** The BNU events page, used as inspiration for the main menu.](media/figures/fig9-bnu-upcoming-events.png)
 
-The design of the BCPA User Interface is derived from the team’s Use Case Diagrams which had to factor in the complexities of sales agreements and the venue managers associated with the BCPA organisation. The challenge behind the overall design was the intuitiveness; the ease at which a human could navigate the system; image cards and event titles were the ideal way to direct our <u>users</u>.
+The design of the BCPA User Interface is derived from the team’s Use Case Diagrams, diagrams which had to factor in the complexities of sales agreements and the venue managers associated with the BCPA organisation. The challenge behind the creative vision was the intuitiveness; the ease at which a human could navigate the system; image cards and event titles were the ideal way to direct our <u>users</u>.
 
-My choice, ensuring accurate reality; modern-day display standards are traditionally 16:9 (e.g. 1920x1080), so each page had been tailored to fit a common denominator we’d see today, hence in my illustration the visible scrollbar on the right-side.
+Ensuring real-world accuracy; modern-day display standards are traditionally 16:9 (e.g. 1920x1080), so each page had been tailored to fit a common denominator that us Consumers would see today, i.e. through Desktop or Electronic Point of Sales.
 
 ![**Figure 10.** Key to the interface components used in the sketches: buttons, input boxes, buttons with required actions, add and remove entry buttons, and the scrollbar, drawn by Callum K.](media/figures/fig10-ui-component-key.png)
 
@@ -164,33 +167,31 @@ The inspiration behind the **Main Menu** was derived from the BNU events page. A
 
 ![**Figure 11.** Login, account creation and email verification screens for the consumer, drawn by Callum K.](media/figures/fig11-ui-login-registration.png)
 
-The creative decisions behind the **Login Page** were that it was intuitive and simple.
+The creative direction behind the **Login Page** were that it must encourage intuitivity and simplicity.
 
-<u>Consumers</u> (Users, Agents, Venue Managers), all must create an account per the User Story as this way we can accurately store the sales of tickets, digital receipts and such connected under one individual; the account owner.
+<u>Consumers</u> MUST create an account as per the User Story which systematically would allow to store the sales of tickets, digital receipts and such under one individual; the account owner. The core principle, one email per account as this ensures data integrity and data security. Implicitly, permission levels would be distributed by the admins of BCPA for whom interacts the pages as Agent, Venue Manager, etc.
 
 ![**Figure 12.** Ticket event screens: seat selection, confirming details, payment and thank you, drawn by Callum K.](media/figures/fig12-ui-ticket-event-booking.png)
 
-**Ticket Purchase** challenged the interactivity implementation as I had to factor a way to not overload the user but also at the same time fulfil the criteria.
+**Ticket Purchase** stifled the simple interactivity implementation; factoring ways to not overload the user but also at the same time fulfil the criteria required a personal brainstorm.
 
-The page displays for a <u>User</u> and gives a vertical column for the number of tickets for x individual, and clickable seat chart.
+<u>Users</u> (and or <u>Consumers</u>) can only enter this page once they are logged-in. Provided is an interactive row and column seat selection system, with ticket selection to accomodate for the type of individual(s) included.
 
-Promotional sales are implied within the sketch and would apply details to the final price and the designated column in reality.
+Promotional sales are implied within the sketch. Ideally the relevant details are added to the final price and designated section.
 
 ![**Figure 13.** Venue manager main menu, with the edit controls and the add new event button that lead into the Event Editor, drawn by Callum K.](media/figures/fig13-ui-venue-manager-menu.png)
 
 ![**Figure 14.** Event Editor screens for the venue manager: seat count, core details, agent contacts, sales agreements, promotion-based seats and save confirmation, drawn by Callum K.](media/figures/fig14-ui-event-editor.png)
 
-The **Event Editor** is a detailed sketch showcasing the intrinsic process at which a <u>Venue Manager</u> controls the metadata and financials of the organisation. As per my work experience in office environments, contractual agreements were both stored physically and digitally: essentially creating a profile linking one individual to another individual or mass-group. In this example _<u>Agents</u>_ lead into _<u>Sales Agreements</u>_.
+The **Event Editor** is a detailed sketch showcasing the intrinsic process at which exclusively a <u>Venue Manager</u> controls the metadata and financials of the organisation. As per my work experience in office environments, contractual agreements were both stored physically and digitally: essentially creating a profile linking <u>one individual</u> to another <u>individual or mass-group</u>. In this example _<u>"Agent (John)"</u>_ leads into _<u>Sales Agreements</u>_.
 
 ![**Figure 15.** Event and show statistics screens for the agent, drawn by Callum K.](media/figures/fig15-ui-event-statistics.png)
 
-The **Event Statistics** is an oversimplified design which the events **only** relevant to the <u>Agent</u> individual. The **Main Menu** page exposes access for Agents where they can see the live metrics and statistics for events/shows being hosted. Financials can be seen as a combination / generalisation or can be individualised via clicking the Event of their choice. Presented “Lorem ipsum” could entail ‘Click interaction (Engagement)’, ’Senior Tickets Sold’, but as there are too many variables, it was best interest to opt for simplicity.
-
-The overall point of entry for the User Interface had been tailored in-mind with devices like Desktops, Tablets and Electronic Point of Sale.
+The **Event Statistics** is an oversimplified design that is exclusive to Agents whomst handle the events **only** relevant to them. The Main Menu leads access for Agents to this page at which they can see the live metrics & statistics for the events/shows. Financials are seen as a combination / generalisation, or better they can be individualised by clicking the singular Event. Presented "Lorem ipsum" could entail ‘Click interaction (Engagement)’, ’Senior Tickets Sold’, however as there are too many variables to account for, it was best to keep simple.
 
 # Project Management
 
-The use of GitHub Issues allowed us the team to delegate tasks to members equally. Utilising GitHub Actions enabled us for collaborative implementations and appropriate version control. The Agile Methodology best suited our approach from the beginning as meeting and peer reviewing opportunities got held every Monday and Tuesday during the academic week. If unforeseen events occurred, we would refer to online textual communications via WhatsApp. In a case study produced by U. K. Kudikyala and U. N. Dulhare (2015), student projects had commonly suffered from late starts and insufficient team communications, which our fixed bi-weekly meets and iterative revisions were oriented to counteract.
+The use of GitHub Issues allowed us the team to delegate tasks to members equally. Utilising GitHub Actions enabled us for collaborative implementations and appropriate version control. The Agile Methodology best suited our approach from the beginning as meeting and peer reviewing opportunities got held every Monday and Tuesday during the academic week. If unforeseen events occurred, we would refer to online textual communications via WhatsApp. In a case study produced by U. K. Kudikyala and U. N. Dulhare (2015), student projects had commonly suffered from late starts and insufficient team communications, which our bi-weekly meets and iterative revisions were oriented to counteract.
 
 Upon planning, the team had coordinated and researched in their relevant areas as delegated by Ionut. At the design stage of the methodology:
 
@@ -199,15 +200,15 @@ Upon planning, the team had coordinated and researched in their relevant areas a
 - (25%) **Abdullah** was assigned to the <u>Consolidated Diagram</u>.
 - (25%) **Callum** was assigned to the <u>System Behaviour Modelling</u>.
 
-Developing the interactive and automatic seat choice, it was modelled as part of Abdullah's diagram, and Callum's interface sketch as to detail the specifics of seat selection whilst including card payment and ticket generation in purchase process.
+Developing the interactive and automatic seat choice, it was modelled as part of Abdullah's diagram and Callum's interface sketch as they detailed the specifics of seat selection whilst including card payment and ticket generation within the purchase process.
 
-Callum's UI Design was challenged by Illia and Ionut as the initial sketch had depicted a tough visual understanding for behaviour of what each element did. Callum revisited this and updated the entire Figma Project to follow the keys seen in **Figure 10**.
+Callum's UI Design was challenged by Illia and Ionut as the initial sketch had depicted a tough visual understanding for behaviour of what each element did. Callum revisited this and updated the entire Figma Project to follow the keys seen in **Figure 10**. Making buttons rounded, inputboxes distinctive, etc.
 
 Ionut's independent model agreed on seat specialisations but disagreed with splitting show selection into search by date, view upcoming events, and search show while making a payment change. Illia did not agree with the change in payment matching Abdullah.
 
 The agent model generated by Abdullah sells for the customer while containing the reviewal of sales and seat allocation. Ionut's diagram mostly agreed with Abdullah's only removing the allocated seat goal and naming reviewal of sales to a simpler View Sales. Illia revised the purchase path reused by the agent.
 
-The venue manager model generated by Abdullah CRUD events and shows as one goal unlike Ionut's model which schedules and reschedules a performance while event and show being specific types of performances. Ionut created Add Event as a use case which Illia removed because scheduling or rescheduling a performance already covers event or show creation while adding cancel performance as well.
+The venue manager model as generated by Abdullah. His CRUD events show as one goal unlike Ionut's model which schedules and reschedules a performance while Event AND Show are being specific types of performances. Ionut created Add Event as a use case which Illia removed because scheduling or rescheduling a performance already covers event or show creation while adding cancel performance as well.
 
 # Conclusion
 
