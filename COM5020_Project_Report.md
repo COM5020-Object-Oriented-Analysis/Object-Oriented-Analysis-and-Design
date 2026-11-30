@@ -19,7 +19,7 @@ COM5020 Object Oriented Analysis and Design: CW1
 | Student Name           | Student ID |
 | ---------------------- | ---------- |
 | Ionut Cristian Ionescu | 22516993   |
-| Abdullah               | 22402342   |
+| Abdullah Khan          | 22402342   |
 | Callum Luke Koppel     | 22522147   |
 | Ilia Ilinich           | 22521475   |
 
