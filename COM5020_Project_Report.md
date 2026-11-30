@@ -124,6 +124,32 @@ These differences provided useful points of comparison during group review, part
 
 # Class Diagram for the Whole System
 
+The whole class diagram and this discussion were produced by Ilia Ilinich.
+
+Twelve classes were identified from the BCPA requirements: Customer, PersonalInformation, VenueManager, Agent, AgentContract, SalesAgreement, Sales, Event, Show, Seat, Promotion and Ticket. Candidate classes were taken from the nouns in the scenario (Larman, 2004) and drawn in ArgoUML (ArgoUML, no date).
+Discussion and Justification of Design Choices
+Compositions: used where a part cannot exist without its whole (OMG, 2017; Fowler, 2004).
+
+1. Customer and PersonalInformation (1 to 1): A customer's visit history and liked shows cannot exist without a registered customer account.
+2. Event and Show (1 to 1..\*): An Event is the overall production and a Show is one dated performance of it, so deleting an event deletes its shows.
+3. Show and Seat (1 to 1..\*): Seats are modelled per show, so each seat has its own status (available, held or sold) for each performance.
+4. AgentContract and SalesAgreement (1 to 1): A SalesAgreement holds the date range (startDate, endDate) of its parent AgentContract.
+
+Associations and Multiplicities (Booch, Rumbaugh and Jacobson, 2005):
+
+1. Customer Ticketing: A Customer (1) buys 0..\* Tickets, each Ticket maps to one Seat (1), and a Seat has 0..1 Ticket, depending on whether it is sold.
+2. Pricing and Promotions: A Promotion (1) prices 0.._ Seats and holds the adult, student, child and senior prices. Promotion and Show are linked 1.._ to 1..\*, so a promotion can be reused across shows. Seat.assignPromotion() moves a seat to another promotion.
+3. Venue Management and Agents: One VenueManager (1) schedules 0.._ Events and oversees 0.._ Agents. Each Agent (1) holds one AgentContract (1). A SalesAgreement assigns 1..\* Seats and each Seat has at most one SalesAgreement (0..1), so one agent cannot sell another agent's seats.
+
+Directed Associations: VenueManager to Agent, Agent to Sales and VenueManager to Sales are navigable one way only (OMG, 2017), as a Sales object does not need to know who views it.
+
+Generalisation and Aggregation: neither is used. A User superclass was considered, since Customer, Agent and VenueManager each repeat signInInfo and Larman (2004) suggests moving a shared attribute up into a superclass. It was left out because the roles share little beyond sign-in. Aggregation was not used because UML gives it little meaning beyond a plain association (Fowler, 2004).
+
+Limitations:
+
+1. Seats are per-show objects, but the brief assigns agents seats by date range, not by show. A physical Seat class with a per-show booking class would fit better.
+2. Sales is not linked to Ticket, so its figures are stored rather than derived from tickets sold.
+
 # System Behaviour Modelling
 
 ![**Figure 8.** Main menu sketch for the BCPA user interface, drawn by Callum K.](media/figures/fig8-ui-main-menu.png)
@@ -193,11 +219,21 @@ In the future we would rely heavier on the Github project management timeline, a
 
 # References
 
-GitHub Repo, 2026. GitHub Repo [online] Available at: <https://github.com/COM5020-Object-Oriented-Analysis/Object-Oriented-Analysis-and-Design> (Accessed 30 November 2026)
-ArgoUML, 2026. ArgoUML [online] Available at: <https://argouml-tigris-org.github.io/tigris/argouml/> (Accessed 30 November 2026).
+
+ArgoUML (no date) ArgoUML. Available at: <https://argouml-tigris-org.github.io/tigris/argouml/> (Accessed: 30 November 2026).
+
+Badashian, A.S., Mahdavi, M., Pourshirmohammadi, A. and Nejad, M.M. (2008) ‘Fundamental Usability Guidelines for User Interface Design’, 2008 International Conference on Computational Sciences and Its Applications. Perugia: IEEE, pp. 106–113. Available at: <https://doi.org/10.1109/ICCSA.2008.45>.
+
+Booch, G., Rumbaugh, J. and Jacobson, I. (2005) The Unified Modeling Language User Guide. 2nd edn. Boston, MA: Addison-Wesley.
 
 Figma, 2026. Figma: the collaborative interface design tool. [online] Available at: <https://www.figma.com/> (Accessed 9 November 2026).
 
-Badashian, A.S., Mahdavi, M., Pourshirmohammadi, A. and Nejad, M.M. (2008) ‘Fundamental Usability Guidelines for User Interface Design’, 2008 International Conference on Computational Sciences and Its Applications. Perugia: IEEE, pp. 106–113. Available at: <https://doi.org/10.1109/ICCSA.2008.45>.
+Fowler, M. (2004) UML Distilled: A Brief Guide to the Standard Object Modeling Language. 3rd edn. Boston, MA: Addison-Wesley.
+
+GitHub Repo, 2026. GitHub Repo [online] Available at: <https://github.com/COM5020-Object-Oriented-Analysis/Object-Oriented-Analysis-and-Design> (Accessed 30 November 2026).
+
+Larman, C. (2004) Applying UML and Patterns: An Introduction to Object-Oriented Analysis and Design and Iterative Development. 3rd edn. Upper Saddle River, NJ: Prentice Hall.
+
+Object Management Group (OMG) (2017) OMG Unified Modeling Language (OMG UML), Version 2.5.1. Available at: <https://www.omg.org/spec/UML/2.5.1/> (Accessed: 30 November 2026).
 
 U. K. Kudikyala and U. N. Dulhare (2015) ‘Using Scrum and Wikis to manage student major projects’, 2015 IEEE 3rd International Conference on MOOCs, Innovation and Technology in Education (MITE), pp. 15–20. Available at: <https://doi.org/10.1109/MITE.2015.7375279>.
