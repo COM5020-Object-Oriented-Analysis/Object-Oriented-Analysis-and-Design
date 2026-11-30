@@ -243,11 +243,21 @@ In the future we would rely heavier on the Github project management timeline, a
 Include your reference here (if any). Preferably you should have a few (5-20), to indicate that you have performed some literature and/or technology review to provide the basis for your project work. Use the Harvard referencing style.
 
 Don’t forget to “cite” your references within the body of the report preceding this section. Otherwise, there is no point including them here.
-GitHub Repo, 2026. GitHub Repo [online] Available at: <https://github.com/COM5020-Object-Oriented-Analysis/Object-Oriented-Analysis-and-Design> (Accessed 30 November 2026)
-ArgoUML, 2026. ArgoUML [online] Available at: <https://argouml-tigris-org.github.io/tigris/argouml/> (Accessed 30 November 2026).
+
+ArgoUML (no date) ArgoUML. Available at: <https://argouml-tigris-org.github.io/tigris/argouml/> (Accessed: 30 November 2026).
+
+Badashian, A.S., Mahdavi, M., Pourshirmohammadi, A. and Nejad, M.M. (2008) ‘Fundamental Usability Guidelines for User Interface Design’, 2008 International Conference on Computational Sciences and Its Applications. Perugia: IEEE, pp. 106–113. Available at: <https://doi.org/10.1109/ICCSA.2008.45>.
+
+Booch, G., Rumbaugh, J. and Jacobson, I. (2005) The Unified Modeling Language User Guide. 2nd edn. Boston, MA: Addison-Wesley.
 
 Figma, 2026. Figma: the collaborative interface design tool. [online] Available at: <https://www.figma.com/> (Accessed 9 November 2026).
 
-Badashian, A.S., Mahdavi, M., Pourshirmohammadi, A. and Nejad, M.M. (2008) ‘Fundamental Usability Guidelines for User Interface Design’, 2008 International Conference on Computational Sciences and Its Applications. Perugia: IEEE, pp. 106–113. Available at: <https://doi.org/10.1109/ICCSA.2008.45>.
+Fowler, M. (2004) UML Distilled: A Brief Guide to the Standard Object Modeling Language. 3rd edn. Boston, MA: Addison-Wesley.
+
+GitHub Repo, 2026. GitHub Repo [online] Available at: <https://github.com/COM5020-Object-Oriented-Analysis/Object-Oriented-Analysis-and-Design> (Accessed 30 November 2026).
+
+Larman, C. (2004) Applying UML and Patterns: An Introduction to Object-Oriented Analysis and Design and Iterative Development. 3rd edn. Upper Saddle River, NJ: Prentice Hall.
+
+Object Management Group (OMG) (2017) OMG Unified Modeling Language (OMG UML), Version 2.5.1. Available at: <https://www.omg.org/spec/UML/2.5.1/> (Accessed: 30 November 2026).
 
 U. K. Kudikyala and U. N. Dulhare (2015) ‘Using Scrum and Wikis to manage student major projects’, 2015 IEEE 3rd International Conference on MOOCs, Innovation and Technology in Education (MITE), pp. 15–20. Available at: <https://doi.org/10.1109/MITE.2015.7375279>.
