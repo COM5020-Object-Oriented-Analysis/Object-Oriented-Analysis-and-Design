@@ -104,19 +104,19 @@ The agent mostly duplicates the customer meaning that during the consolidation s
 
 # The Use Case Diagram for the Whole System
 
-The consolidated Use Case Diagram (Figure 7) integrates the Consumer, Agent and Venue Manager models into a single representation of the BCPA Online Ticketing System. Its purpose is to identify shared functionality, reconcile differences between the individual diagrams and remove unnecessary duplication. 
+The consolidated Use Case Diagram (Figure 7) integrates the Consumer, Agent and Venue Manager models into a single representation of the BCPA Online Ticketing System. Its purpose is to identify shared functionality, reconcile differences between the individual diagrams and remove unnecessary duplication.
 
-A generalised User actor was introduced to represent functionality common to all three actors, particularly authentication. This reduces repetition while allowing each specialised actor to retain responsibilities relevant to its role. Consumers and Agents share functions such as profile verification, show selection, seat selection and ticket purchasing. However, Agents operate under sales agreements that restrict which seats they can access. 
+A generalised User actor was introduced to represent functionality common to all three actors, particularly authentication. This reduces repetition while allowing each specialised actor to retain responsibilities relevant to its role. Consumers and Agents share functions such as profile verification, show selection, seat selection and ticket purchasing. However, Agents operate under sales agreements that restrict which seats they can access.
 
-The model uses Use Case generalisation to distinguish interactive seat selection from automatic best-available seat selection. Conditional volume discounts are represented through an <<extend>> relationship, while credit-card payment and ticket generation form part of the purchasing process. Seat-holding restrictions and automatic release after a timeout are retained in the supporting Use Case descriptions rather than modelled as separate user goals. 
+The model uses Use Case generalisation to distinguish interactive seat selection from automatic best-available seat selection. Conditional volume discounts are represented through an `<<extend>>` relationship, while credit-card payment and ticket generation form part of the purchasing process. Seat-holding restrictions and automatic release after a timeout are retained in the supporting Use Case descriptions rather than modelled as separate user goals.
 
 Venue Manager functionality includes scheduling and rescheduling performances, controlling purchase limits, managing promotions and discounts, and administering agent agreements. The scheduling Use Cases were refined to distinguish general scheduling activities from their event-specific and show-specific variations, as worked upon by Ilia. This was intended to improve consistency with the system's Class Diagram.
 
-Alongside Ionut's models, Abdullah independently developed Consumer, Agent and Venue Manager Use Case Diagrams, providing alternative modelling approaches for consideration during consolidation. 
+Alongside Ionut's models, Abdullah independently developed Consumer, Agent and Venue Manager Use Case Diagrams, providing alternative modelling approaches for consideration during consolidation.
 
-In the Consumer models, both students used generalisation to distinguish manual and automatic seat selection. However, Abdullah named these Interactive Selection and Automatic Selection, whereas Ionut used Select Seat Interactively and Select Best Available Seat.  
+In the Consumer models, both students used generalisation to distinguish manual and automatic seat selection. However, Abdullah named these Interactive Selection and Automatic Selection, whereas Ionut used Select Seat Interactively and Select Best Available Seat.
 
-For the Venue Manager, Abdullah grouped adding, cancelling and rescheduling events under Manage Events/Shows, whereas Ionut created separate Use Cases for scheduling and rescheduling events and shows. 
+For the Venue Manager, Abdullah grouped adding, cancelling and rescheduling events under Manage Events/Shows, whereas Ionut created separate Use Cases for scheduling and rescheduling events and shows.
 
 These differences provided useful points of comparison during group review, particularly when considering consistent naming, shared functionality and role-specific requirements. Although Ionut constructed the consolidated diagram, Abdullah's independently developed models and participation in discussions contributed to the group's evaluation of the final design.
 
@@ -223,6 +223,7 @@ In the future we would rely heavier on the Github project management timeline, a
 Include your reference here (if any). Preferably you should have a few (5-20), to indicate that you have performed some literature and/or technology review to provide the basis for your project work. Use the Harvard referencing style.
 
 Don’t forget to “cite” your references within the body of the report preceding this section. Otherwise, there is no point including them here.
+ArgoUML, 2026. ArgoUML [online] Available at: <https://argouml-tigris-org.github.io/tigris/argouml/> (Accessed 30 November 2026).
 
 Figma, 2026. Figma: the collaborative interface design tool. [online] Available at: <https://www.figma.com/> (Accessed 9 November 2026).
 
