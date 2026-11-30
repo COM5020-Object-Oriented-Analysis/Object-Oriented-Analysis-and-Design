@@ -223,6 +223,7 @@ In the future we would rely heavier on the Github project management timeline, a
 Include your reference here (if any). Preferably you should have a few (5-20), to indicate that you have performed some literature and/or technology review to provide the basis for your project work. Use the Harvard referencing style.
 
 Don’t forget to “cite” your references within the body of the report preceding this section. Otherwise, there is no point including them here.
+GitHub Repo, 2026. GitHub Repo [online] Available at: <https://github.com/COM5020-Object-Oriented-Analysis/Object-Oriented-Analysis-and-Design> (Accessed 30 November 2026)
 ArgoUML, 2026. ArgoUML [online] Available at: <https://argouml-tigris-org.github.io/tigris/argouml/> (Accessed 30 November 2026).
 
 Figma, 2026. Figma: the collaborative interface design tool. [online] Available at: <https://www.figma.com/> (Accessed 9 November 2026).
