@@ -39,10 +39,6 @@ When users select interactive seat selection, they are presented with a floor ch
 
 # Individual Use Case Diagrams
 
-- The Consumer
-- The Venue Manager
-- The Agent
-
 The tables below list the use cases on the diagrams the group chose (Figures 1–3).
 
 Ionut drew the consumer, agent, and venue-manager sheets on 19 October 2026. Abdullah drew his own consumer sheet on 18 October, then an agent sheet and a venue-manager sheet on 26 October. On 17 November 2026 Ilia revised the root model. Purchase now includes card payment and mailing, and the volume discount extends purchase. Cancel performance was added, and Add Event was removed. The group adopted that root file as the model for this section.
