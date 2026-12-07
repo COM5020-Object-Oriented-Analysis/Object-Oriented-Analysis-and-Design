@@ -153,7 +153,7 @@ This section will lead through the User Experience belonging to each Consumer: t
 
 ![**Figure 9.** The BNU events page, used as inspiration for the main menu.](media/figures/fig9-bnu-upcoming-events.png)
 
-The design of the BCPA User Interface is derived from the team’s Use Case Diagrams, diagrams which had to factor in the complexities of sales agreements and the venue managers associated with the BCPA organisation. The challenge behind the creative vision was the intuitiveness; the ease at which a human could navigate the system; image cards and event titles were the ideal way to direct our ++users++.
+The design of the BCPA User Interface is derived from the team’s Use Case Diagrams, diagrams which had to factor in the complexities of sales agreements and the venue managers associated with the BCPA organisation. The challenge behind the creative vision was the intuitiveness; the ease at which a human could navigate the system; image cards and event titles were the ideal way to direct our <u>users</u>.
 
 Ensuring real-world accuracy; modern-day display standards are traditionally 16:9 (e.g. 1920x1080), so each page had been tailored to fit a common denominator that us Consumers would see today, i.e. through Desktop or Electronic Point of Sales.
 
@@ -167,13 +167,13 @@ The inspiration behind the **Main Menu** was derived from the BNU events page. A
 
 The creative direction behind the **Login Page** were that it must encourage intuitivity and simplicity.
 
-++Consumers++ MUST create an account as per the User Story which systematically would allow to store the sales of tickets, digital receipts and such under one individual; the account owner. The core principle, one email per account as this ensures data integrity and data security. Implicitly, permission levels would be distributed by the admins of BCPA for whom interacts the pages as Agent, Venue Manager, etc.
+<u>Consumers</u> MUST create an account as per the User Story which systematically would allow to store the sales of tickets, digital receipts and such under one individual; the account owner. The core principle, one email per account as this ensures data integrity and data security. Implicitly, permission levels would be distributed by the admins of BCPA for whom interacts the pages as Agent, Venue Manager, etc.
 
 ![**Figure 12.** Ticket event screens: seat selection, confirming details, payment and thank you, drawn by Callum K.](media/figures/fig12-ui-ticket-event-booking.png)
 
 **Ticket Purchase** stifled the simple interactivity implementation; factoring ways to not overload the user but also at the same time fulfil the criteria required a personal brainstorm.
 
-++Users++ (and or ++Consumers++) can only enter this page once they are logged-in. Provided is an interactive row and column seat selection system, with ticket selection to accomodate for the type of individual(s) included.
+<u>Users</u> (and or <u>Consumers</u>) can only enter this page once they are logged-in. Provided is an interactive row and column seat selection system, with ticket selection to accomodate for the type of individual(s) included.
 
 Promotional sales are implied within the sketch. Ideally the relevant details are added to the final price and designated section.
 
@@ -181,7 +181,7 @@ Promotional sales are implied within the sketch. Ideally the relevant details ar
 
 ![**Figure 14.** Event Editor screens for the venue manager: seat count, core details, agent contacts, sales agreements, promotion-based seats and save confirmation, drawn by Callum K.](media/figures/fig14-ui-event-editor.png)
 
-The **Event Editor** is a detailed sketch showcasing the intrinsic process at which exclusively a ++Venue Manager++ controls the metadata and financials of the organisation. As per my work experience in office environments, contractual agreements were both stored physically and digitally: essentially creating a profile linking ++one individual++ to another ++individual or mass-group++. In this example ++_"Agent (John)"_++ leads into ++_Sales Agreements_++.
+The **Event Editor** is a detailed sketch showcasing the intrinsic process at which exclusively a <u>Venue Manager</u> controls the metadata and financials of the organisation. As per my work experience in office environments, contractual agreements were both stored physically and digitally: essentially creating a profile linking <u>one individual</u> to another <u>individual or mass-group</u>. In this example <u>"Agent (John)"</u> leads into <u>Sales Agreements</u>.
 
 ![**Figure 15.** Event and show statistics screens for the agent, drawn by Callum K.](media/figures/fig15-ui-event-statistics.png)
 
@@ -193,10 +193,10 @@ The use of GitHub Issues allowed us the team to delegate tasks to members equall
 
 Upon planning, the team had coordinated and researched in their relevant areas as delegated by Ionut. At the design stage of the methodology:
 
-- (25%) **Ionut** was self-assigned to generate the ++Individual Use Case Diagrams++.
-- (25%) **Illia** was assigned to the ++Class Diagrams++.
-- (25%) **Abdullah** was assigned to the ++Consolidated Diagram++.
-- (25%) **Callum** was assigned to the ++System Behaviour Modelling++.
+- (25%) **Ionut** was self-assigned to generate the <u>Individual Use Case Diagrams</u>.
+- (25%) **Illia** was assigned to the <u>Class Diagrams</u>.
+- (25%) **Abdullah** was assigned to the <u>Consolidated Diagram</u>.
+- (25%) **Callum** was assigned to the <u>System Behaviour Modelling</u>.
 
 Ionut drew the consumer, agent, and venue-manager sheets on 19 October 2026. Abdullah drew his own consumer sheet on 18 October, then an agent sheet and a venue-manager sheet on 26 October. On 17 November 2026 Ilia revised the root model.Cancel performance was added, and Add Event was removed. The group settled on diagrams figures 1-3 as canonical.
 
