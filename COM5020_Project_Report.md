@@ -118,7 +118,7 @@ These differences provided useful points of comparison during group review, part
 
 # Class Diagram for the Whole System
 
-![**Figure 16.** Class Diagram for the Whole System created by Ilia Ilinich](media/figures/Figure16.jpg)
+![**Figure 16.** Class Diagram for the Whole System created by Ilia Ilinich](media/figures/figure16.jpg)
 
 Twelve classes were identified from the BCPA requirements: Customer, PersonalInformation, VenueManager, Agent, AgentContract, SalesAgreement, Sales, Event, Show, Seat, Promotion and Ticket. Candidate classes were taken from the nouns in the scenario (Larman, 2004) and drawn in ArgoUML (ArgoUML, no date).
 Discussion and Justification of Design Choices
