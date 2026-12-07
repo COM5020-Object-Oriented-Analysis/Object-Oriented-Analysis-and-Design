@@ -100,7 +100,7 @@ The agent mostly duplicates the customer meaning that during the consolidation s
 
 # The Use Case Diagram for the Whole System
 
-The consolidated Use Case Diagram (Figure 7) integrates the Consumer, Agent and Venue Manager models into a single representation of the BCPA Online Ticketing System. Its purpose is to identify shared functionality, reconcile differences between the individual diagrams and remove unnecessary duplication.
+The consolidated Use Case Diagram integrates the Consumer, Agent and Venue Manager models into a single representation of the BCPA Online Ticketing System. Its purpose is to identify shared functionality, reconcile differences between the individual diagrams and remove unnecessary duplication.
 
 A generalised User actor was introduced to represent functionality common to all three actors, particularly authentication. This reduces repetition while allowing each specialised actor to retain responsibilities relevant to its role. Consumers and Agents share functions such as profile verification, show selection, seat selection and ticket purchasing. However, Agents operate under sales agreements that restrict which seats they can access.
 
