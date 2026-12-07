@@ -39,9 +39,7 @@ When users select interactive seat selection, they are presented with a floor ch
 
 # Individual Use Case Diagrams
 
-The tables below list the use cases on the diagrams the group chose (Figures 1–3).
-
-Ionut drew the consumer, agent, and venue-manager sheets on 19 October 2026. Abdullah drew his own consumer sheet on 18 October, then an agent sheet and a venue-manager sheet on 26 October. On 17 November 2026 Ilia revised the root model. Purchase now includes card payment and mailing, and the volume discount extends purchase. Cancel performance was added, and Add Event was removed. The group adopted that root file as the model for this section.
+The tables below list the use cases shown in Figures 1 to 3, the diagrams the team chose.
 
 ### Consumer (Figure 1)
 
@@ -127,15 +125,15 @@ Discussion and Justification of Design Choices
 Compositions: used where a part cannot exist without its whole (OMG, 2017; Fowler, 2004).
 
 1. Customer and PersonalInformation (1 to 1): A customer's visit history and liked shows cannot exist without a registered customer account.
-2. Event and Show (1 to 1..\*): An Event is the overall production and a Show is one dated performance of it, so deleting an event deletes its shows.
-3. Show and Seat (1 to 1..\*): Seats are modelled per show, so each seat has its own status (available, held or sold) for each performance.
+2. Event and Show (1 to 1..): An Event is the overall production and a Show is one dated performance of it, so deleting an event deletes its shows.
+3. Show and Seat (1 to 1..): Seats are modelled per show, so each seat has its own status (available, held or sold) for each performance.
 4. AgentContract and SalesAgreement (1 to 1): A SalesAgreement holds the date range (startDate, endDate) of its parent AgentContract.
 
 Associations and Multiplicities (Booch, Rumbaugh and Jacobson, 2005):
 
-1. Customer Ticketing: A Customer (1) buys 0..\* Tickets, each Ticket maps to one Seat (1), and a Seat has 0..1 Ticket, depending on whether it is sold.
-2. Pricing and Promotions: A Promotion (1) prices 0.._ Seats and holds the adult, student, child and senior prices. Promotion and Show are linked 1.._ to 1..\*, so a promotion can be reused across shows. Seat.assignPromotion() moves a seat to another promotion.
-3. Venue Management and Agents: One VenueManager (1) schedules 0.._ Events and oversees 0.._ Agents. Each Agent (1) holds one AgentContract (1). A SalesAgreement assigns 1..\* Seats and each Seat has at most one SalesAgreement (0..1), so one agent cannot sell another agent's seats.
+1. Customer Ticketing: A Customer (1) buys 0.. Tickets, each Ticket maps to one Seat (1), and a Seat has 0..1 Ticket, depending on whether it is sold.
+2. Pricing and Promotions: A Promotion (1) prices 0.._ Seats and holds the adult, student, child and senior prices. Promotion and Show are linked 1.._ to 1.., so a promotion can be reused across shows. Seat.assignPromotion() moves a seat to another promotion.
+3. Venue Management and Agents: One VenueManager (1) schedules 0.._ Events and oversees 0.._ Agents. Each Agent (1) holds one AgentContract (1). A SalesAgreement assigns 1.. Seats and each Seat has at most one SalesAgreement (0..1), so one agent cannot sell another agent's seats.
 
 Directed Associations: VenueManager to Agent, Agent to Sales and VenueManager to Sales are navigable one way only (OMG, 2017), as a Sales object does not need to know who views it.
 
@@ -155,7 +153,7 @@ This section will lead through the User Experience belonging to each Consumer: t
 
 ![**Figure 9.** The BNU events page, used as inspiration for the main menu.](media/figures/fig9-bnu-upcoming-events.png)
 
-The design of the BCPA User Interface is derived from the team’s Use Case Diagrams, diagrams which had to factor in the complexities of sales agreements and the venue managers associated with the BCPA organisation. The challenge behind the creative vision was the intuitiveness; the ease at which a human could navigate the system; image cards and event titles were the ideal way to direct our <u>users</u>.
+The design of the BCPA User Interface is derived from the team’s Use Case Diagrams, diagrams which had to factor in the complexities of sales agreements and the venue managers associated with the BCPA organisation. The challenge behind the creative vision was the intuitiveness; the ease at which a human could navigate the system; image cards and event titles were the ideal way to direct our ++users++.
 
 Ensuring real-world accuracy; modern-day display standards are traditionally 16:9 (e.g. 1920x1080), so each page had been tailored to fit a common denominator that us Consumers would see today, i.e. through Desktop or Electronic Point of Sales.
 
@@ -169,13 +167,13 @@ The inspiration behind the **Main Menu** was derived from the BNU events page. A
 
 The creative direction behind the **Login Page** were that it must encourage intuitivity and simplicity.
 
-<u>Consumers</u> MUST create an account as per the User Story which systematically would allow to store the sales of tickets, digital receipts and such under one individual; the account owner. The core principle, one email per account as this ensures data integrity and data security. Implicitly, permission levels would be distributed by the admins of BCPA for whom interacts the pages as Agent, Venue Manager, etc.
+++Consumers++ MUST create an account as per the User Story which systematically would allow to store the sales of tickets, digital receipts and such under one individual; the account owner. The core principle, one email per account as this ensures data integrity and data security. Implicitly, permission levels would be distributed by the admins of BCPA for whom interacts the pages as Agent, Venue Manager, etc.
 
 ![**Figure 12.** Ticket event screens: seat selection, confirming details, payment and thank you, drawn by Callum K.](media/figures/fig12-ui-ticket-event-booking.png)
 
 **Ticket Purchase** stifled the simple interactivity implementation; factoring ways to not overload the user but also at the same time fulfil the criteria required a personal brainstorm.
 
-<u>Users</u> (and or <u>Consumers</u>) can only enter this page once they are logged-in. Provided is an interactive row and column seat selection system, with ticket selection to accomodate for the type of individual(s) included.
+++Users++ (and or ++Consumers++) can only enter this page once they are logged-in. Provided is an interactive row and column seat selection system, with ticket selection to accomodate for the type of individual(s) included.
 
 Promotional sales are implied within the sketch. Ideally the relevant details are added to the final price and designated section.
 
@@ -183,7 +181,7 @@ Promotional sales are implied within the sketch. Ideally the relevant details ar
 
 ![**Figure 14.** Event Editor screens for the venue manager: seat count, core details, agent contacts, sales agreements, promotion-based seats and save confirmation, drawn by Callum K.](media/figures/fig14-ui-event-editor.png)
 
-The **Event Editor** is a detailed sketch showcasing the intrinsic process at which exclusively a <u>Venue Manager</u> controls the metadata and financials of the organisation. As per my work experience in office environments, contractual agreements were both stored physically and digitally: essentially creating a profile linking <u>one individual</u> to another <u>individual or mass-group</u>. In this example _<u>"Agent (John)"</u>_ leads into _<u>Sales Agreements</u>_.
+The **Event Editor** is a detailed sketch showcasing the intrinsic process at which exclusively a ++Venue Manager++ controls the metadata and financials of the organisation. As per my work experience in office environments, contractual agreements were both stored physically and digitally: essentially creating a profile linking ++one individual++ to another ++individual or mass-group++. In this example ++_"Agent (John)"_++ leads into ++_Sales Agreements_++.
 
 ![**Figure 15.** Event and show statistics screens for the agent, drawn by Callum K.](media/figures/fig15-ui-event-statistics.png)
 
@@ -195,10 +193,12 @@ The use of GitHub Issues allowed us the team to delegate tasks to members equall
 
 Upon planning, the team had coordinated and researched in their relevant areas as delegated by Ionut. At the design stage of the methodology:
 
-- (25%) **Ionut** was self-assigned to generate the <u>Individual Use Case Diagrams</u>.
-- (25%) **Illia** was assigned to the <u>Class Diagrams</u>.
-- (25%) **Abdullah** was assigned to the <u>Consolidated Diagram</u>.
-- (25%) **Callum** was assigned to the <u>System Behaviour Modelling</u>.
+- (25%) **Ionut** was self-assigned to generate the ++Individual Use Case Diagrams++.
+- (25%) **Illia** was assigned to the ++Class Diagrams++.
+- (25%) **Abdullah** was assigned to the ++Consolidated Diagram++.
+- (25%) **Callum** was assigned to the ++System Behaviour Modelling++.
+
+Ionut drew the consumer, agent, and venue-manager sheets on 19 October 2026. Abdullah drew his own consumer sheet on 18 October, then an agent sheet and a venue-manager sheet on 26 October. On 17 November 2026 Ilia revised the root model.Cancel performance was added, and Add Event was removed. The group settled on diagrams figures 1-3 as canonical.
 
 Developing the interactive and automatic seat choice, it was modelled as part of Abdullah's diagram and Callum's interface sketch as they detailed the specifics of seat selection whilst including card payment and ticket generation within the purchase process.
 
